@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "metanorma-cli", github: "metanorma/metanorma-cli", branch: "main"
+gem "metanorma-cli"
 
 # ogcapi-openapi sample (metanorma-ogc#153): the plugin + its model gem,
 # riding main until the first releases train
